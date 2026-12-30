@@ -257,7 +257,7 @@ document.querySelectorAll('.filters button').forEach(button => {
   button.addEventListener('click', () => {
     document.querySelector('.filters .active').classList.remove('active');
     button.classList.add('active');
-    const filter = button.dataset.filter
+    const filter = button.dataset.filter;
     document.querySelectorAll('[data-cat]').forEach(card => {
       card.classList.toggle('hide', filter !== 'all' && !card.dataset.cat.split(' ').includes(filter));
     });
@@ -266,4 +266,3 @@ document.querySelectorAll('.filters button').forEach(button => {
 </script>
 </body>
 </html>
-
